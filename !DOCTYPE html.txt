@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>متجر المنتجات الطبيعية</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@500&display=swap');
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Cairo', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+                  url('https://images.unsplash.com/photo-1607017502515-d499d2b0d17e') no-repeat center center/cover;
+      height: 100vh;
+      color: #fff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }
+
+    .container {
+      background-color: rgba(0, 0, 0, 0.6);
+      padding: 40px;
+      border-radius: 15px;
+      border: 2px solid #d4af37; /* اللون الذهبي */
+      max-width: 500px;
+    }
+
+    h1 {
+      font-size: 2.5em;
+      color: #d4af37;
+      margin-bottom: 15px;
+    }
+
+    p {
+      font-size: 1.2em;
+      line-height: 1.6;
+      margin-bottom: 25px;
+    }
+
+    .phone {
+      font-size: 1.4em;
+      background-color: #d4af37;
+      color: #000;
+      padding: 12px 25px;
+      border-radius: 10px;
+      text-decoration: none;
+      transition: background-color 0.3s ease;
+    }
+
+    .phone:hover {
+      background-color: #bfa437;
+    }
+
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 1.8em;
+      }
+      p {
+        font-size: 1em;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>مرحبًا بكم في متجرنا الطبيعي</h1>
+    <p>
+      هنا تجدون أجود أنواع العسل الطبيعي، زيت الزيتون البكر، أملو الأصيل ومنتجات طبيعية مغربية 100٪.<br>
+      صحتكم ورضاكم هدفنا الأول. طلبكم موجود!
+    </p>
+    <a class="phone" href="tel:0775002337">📞 اتصل بنا: 0775002337</a>
+  </div>
+</body>
+</html>
